@@ -1,0 +1,14 @@
+{
+  "titulo": "🧭 Vidas en Movimiento: acompañar, derivar y dar continuidad transforma vidas",
+  "slug": "vidas-en-movimiento-acompanar-derivar-dar-continuidad",
+  "estado": "publish",
+  "categorias": ["ayuda-a-la-infancia", "desarrollo-social"],
+  "etiquetas": ["Vidas en Movimiento", "Fundación FEMSA", "El Diálogo Interamericano", "Movilidad humana", "Migración", "Niñez migrante", "Protección", "América Latina"],
+  "comentarios": false,
+  "extracto": "La Fundación Eugenio Mendoza, junto con Fundación FEMSA y El Diálogo Interamericano, impulsa Vidas en Movimiento: identificar, acompañar, derivar y dar continuidad a la atención de familias en movilidad.",
+  "imagen_destacada": "vidas-en-movimiento-portada.jpg",
+  "medios": {
+    "vidas-en-movimiento-portada.jpg": {"titulo": "Vidas en Movimiento – portada", "alt": "Afiche de Vidas en Movimiento: Acompañar, derivar y dar continuidad transforma vidas"},
+    "vidas-en-movimiento-afiche.jpg": {"titulo": "Vidas en Movimiento – afiche", "alt": "Afiche de Vidas en Movimiento con fotos de familias migrantes y los cuatro pasos: identificar, acompañar, derivar y dar continuidad. Más coordinación, más protección, más futuro. Fundación Eugenio Mendoza, FEMSA Foundation y El Diálogo"}
+  }
+}

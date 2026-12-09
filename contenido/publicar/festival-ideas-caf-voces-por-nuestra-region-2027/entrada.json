@@ -1,0 +1,19 @@
+{
+  "titulo": "🇲🇽 Festival de Ideas CAF 2027 «Voces por nuestra región»: México, país invitado",
+  "slug": "festival-ideas-caf-voces-por-nuestra-region-2027",
+  "estado": "publish",
+  "categorias": ["eventos", "desarrollo-social"],
+  "etiquetas": ["CAF", "Festival de Ideas CAF", "Voces por nuestra región", "Foro Internacional CAF", "México", "Panamá", "América Latina y el Caribe", "Cultura", "Innovación"],
+  "comentarios": false,
+  "extracto": "CAF celebra el Festival de Ideas «Voces por nuestra región» el 26 de enero de 2027 en el Panamá Convention Center, con México como país invitado. Inscripciones abiertas.",
+  "imagen_destacada": "festival-ideas-caf-portada.jpg",
+  "medios": {
+    "festival-ideas-caf-portada.jpg": {"titulo": "Festival de Ideas CAF 2027 – portada", "alt": "Afiche del Festival de Ideas CAF Voces por nuestra región, México país invitado"},
+    "festival-ideas-caf-afiche.jpg": {"titulo": "Festival de Ideas CAF 2027 – afiche", "alt": "Afiche del Festival de Ideas CAF Voces por nuestra región: prácticas que unen, redes que sostienen. México país invitado. 26 de enero de 2027, Panamá Convention Center. Registros abiertos"}
+  },
+  "evento": {
+    "titulo": "Festival de Ideas CAF: Voces por nuestra región",
+    "inicio": "2027-01-26",
+    "lugar": "Panamá Convention Center, Ciudad de Panamá, Panamá"
+  }
+}
