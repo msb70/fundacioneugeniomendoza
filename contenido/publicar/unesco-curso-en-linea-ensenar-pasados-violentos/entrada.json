@@ -1,0 +1,13 @@
+{
+  "titulo": "📚 La UNESCO lanza un curso en línea para enseñar sobre los pasados violentos",
+  "slug": "unesco-curso-en-linea-ensenar-pasados-violentos",
+  "estado": "publish",
+  "categorias": ["educacion"],
+  "etiquetas": ["UNESCO", "Docentes", "Formación docente", "Enseñanza de la historia", "Educación para la paz", "Memoria histórica", "Curso en línea"],
+  "comentarios": false,
+  "extracto": "El curso de la UNESCO «Enseñar y aprender sobre los pasados violentos» ofrece a los docentes métodos para abordar la historia de la violencia en el aula de manera reflexiva y responsable.",
+  "imagen_destacada": "unesco-pasados-violentos-portada.jpg",
+  "medios": {
+    "unesco-pasados-violentos-portada.jpg": {"titulo": "Curso UNESCO Enseñar y aprender sobre los pasados violentos – portada", "alt": "Enseñar y aprender sobre los pasados violentos: curso en línea de la UNESCO para docentes"}
+  }
+}
