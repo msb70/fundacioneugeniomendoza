@@ -1,0 +1,14 @@
+{
+  "titulo": "🔬 Fundación ONE Education lleva STEAM+ desde la primera infancia a dos encuentros científicos",
+  "slug": "fundacion-one-education-steam-primera-infancia-latam-steam-2027",
+  "estado": "publish",
+  "categorias": ["educacion", "ayuda-a-la-infancia"],
+  "etiquetas": ["Fundación ONE Education", "STEAM", "Primera infancia", "Micromundos STEAM+", "Red Colombiana de Mujeres Científicas", "LATAM STEAM", "Docentes", "Mujeres en la ciencia", "Colombia"],
+  "comentarios": false,
+  "extracto": "La Fundación ONE Education fue invitada a la Convención Anual 2026 de la Red Colombiana de Mujeres Científicas y seleccionada para la V Escuela de Verano y Conferencia LATAM STEAM 2027, donde compartirá sus Micromundos STEAM+ en la primera infancia.",
+  "imagen_destacada": "one-education-steam-portada.jpg",
+  "medios": {
+    "one-education-steam-portada.jpg": {"titulo": "STEAM+ desde la primera infancia – Fundación ONE Education – portada", "alt": "Portada: STEAM+ desde la primera infancia, Gina Alexandra Pedraza Monsalve, Fundación ONE Education"},
+    "one-education-steam-afiche.jpg": {"titulo": "STEAM+ desde la primera infancia – Fundación ONE Education – afiche", "alt": "Afiche STEAM+ desde la primera infancia: invitación a la Convención Anual 2026 de la Red Colombiana de Mujeres Científicas y selección para la V Escuela de Verano y Conferencia LATAM STEAM 2027; Gina Alexandra Pedraza Monsalve, Fundación ONE Education"}
+  }
+}
