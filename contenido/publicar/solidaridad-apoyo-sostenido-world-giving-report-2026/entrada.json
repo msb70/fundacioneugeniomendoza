@@ -1,0 +1,17 @@
+{
+  "titulo": "🤝 Cómo convertir la solidaridad en apoyo sostenido",
+  "slug": "solidaridad-apoyo-sostenido-world-giving-report-2026",
+  "estado": "publish",
+  "categorias": ["desarrollo-social"],
+  "etiquetas": ["Fundación Eugenio Mendoza", "AFE Colombia", "Charities Aid Foundation", "World Giving Report", "Filantropía", "Donación", "Sociedad civil", "Voluntariado", "Medición de impacto", "UNICEF", "Colombia", "Venezuela", "América Latina"],
+  "comentarios": false,
+  "extracto": "El World Giving Report 2026 muestra cómo se dona en Colombia, qué necesitan las organizaciones sociales y qué preguntas vale la pena investigar en Venezuela.",
+  "imagen_destacada": "world-giving-report-2026-colombia-portada.jpg",
+  "medios": {
+    "world-giving-report-2026-colombia-portada.jpg": {"titulo": "Cómo convertir la solidaridad en apoyo sostenido – portada", "alt": "Portada: Cómo convertir la solidaridad en apoyo sostenido. El 36 % dona directamente a quien lo necesita y solo el 21 % a organizaciones sociales, junto a la tapa del informe de AFE Colombia"},
+    "world-giving-report-2026-colombia-tapa.jpg": {"titulo": "Colombia en el World Giving Report 2026, AFE Colombia – tapa", "alt": "Tapa del informe país Colombia en el World Giving Report 2026: generosidad individual y capacidades del sector social, AFE Colombia y Charities Aid Foundation"},
+    "generosidad-2026-fem-infografia.jpg": {"titulo": "Cómo se canaliza la solidaridad en Colombia – infografía FEM", "alt": "Infografía: 54 % donó dinero, 36 % donó directamente a personas, 21 % a organizaciones y 26 % hizo voluntariado; reparto del dinero donado (50 % directo, 26 % organizaciones, 24 % vía religiosa); confianza y capacidad del sector; Venezuela requiere una lectura propia"},
+    "generosidad-2026-fem-infografia.pdf": {"titulo": "Cómo se canaliza la solidaridad en Colombia – infografía FEM (PDF)", "alt": ""},
+    "afe-colombia-world-giving-report-2026.pdf": {"titulo": "AFE Colombia – Colombia en el World Giving Report 2026 (PDF)", "alt": ""}
+  }
+}
