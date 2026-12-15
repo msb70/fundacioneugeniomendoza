@@ -1,0 +1,26 @@
+{
+  "titulo": "🔬 5.º aniversario de la Red de Comunidades Docentes STEM+ Latinoamérica: última reunión del año",
+  "slug": "aniversario-red-docentes-stem-latinoamerica-2026",
+  "estado": "publish",
+  "categorias": ["eventos", "educacion"],
+  "etiquetas": ["Red de Comunidades Docentes STEM+", "Red STEM Latinoamérica", "CIDSTEM", "PUCV", "Siemens Stiftung", "Educación STEM", "Docentes", "América Latina"],
+  "comentarios": false,
+  "extracto": "La Red de Comunidades Docentes STEM+ Latinoamérica celebra cinco años con su última reunión virtual del año, el martes 15 de diciembre de 2026 a las 5:00 p. m. (Venezuela).",
+  "imagen_destacada": "red-docentes-stem-portada.jpg",
+  "medios": {
+    "red-docentes-stem-portada.jpg": {
+      "titulo": "Aniversario Red de Comunidades Docentes STEM+ Latinoamérica – portada",
+      "alt": "Portada: 5 años de la Red de Comunidades Docentes STEM+ Latinoamérica, última reunión del año, martes 15 de diciembre de 2026, virtual"
+    },
+    "red-docentes-stem-afiche.jpg": {
+      "titulo": "Aniversario Red de Comunidades Docentes STEM+ Latinoamérica – afiche",
+      "alt": "Afiche del 5.º aniversario de la Red de Comunidades Docentes STEM+ Latinoamérica: martes 15 de diciembre de forma virtual; 18:00 h Chile, Argentina y Uruguay; 17:00 h Bolivia, Venezuela y República Dominicana; 16:00 h Colombia, Perú, Ecuador y Cuba; 15:00 h México, Costa Rica y El Salvador; www.cidstem.cl/docentestemlatam"
+    }
+  },
+  "evento": {
+    "titulo": "5.º aniversario de la Red de Comunidades Docentes STEM+ Latinoamérica",
+    "inicio": "2026-12-15",
+    "hora": "5:00 p. m. (Venezuela) · 4:00 p. m. (Colombia)",
+    "lugar": "En línea (reunión virtual)"
+  }
+}
