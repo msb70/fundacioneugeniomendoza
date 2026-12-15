@@ -126,7 +126,9 @@ jobs:
 
   deploy:
     needs: sync
-    if: needs.sync.outputs.changed == 'true'
+    # Un sync relanzado (intento > 1) viene de una cadena que falló: puede haber cambios ya en main
+    # (p. ej. eventos.json de publicar-wordpress.yml) sin desplegar, así que se despliega igualmente.
+    if: needs.sync.outputs.changed == 'true' || (inputs.intento || '1') != '1'
     uses: ./.github/workflows/deploy.yml
     with:
       ref: main

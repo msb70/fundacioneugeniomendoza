@@ -20,6 +20,10 @@ on:
         description: 'Carpeta a publicar (vacío = todas las nuevas o cambiadas), p. ej. contenido/publicar/mi-entrada'
         required: false
         default: ''
+      intento:
+        description: 'Número de intento (lo rellena el propio workflow al relanzarse)'
+        required: false
+        default: '1'
 
 permissions:
   contents: write
@@ -32,6 +36,7 @@ concurrency:
 jobs:
   publicar:
     runs-on: ubuntu-24.04
+    timeout-minutes: 12
     outputs:
       changed: ${{ steps.commit.outputs.changed }}
     steps:
@@ -39,12 +44,44 @@ jobs:
         with:
           ref: main
 
+      # Igual que sync-wordpress.yml: algunos runners no tienen ruta a Hostinger (Errno 101) durante
+      # toda su vida (22-10, 27-10 y 15-12-2026). Se comprueba en ~30 s y, si no hay acceso, el
+      # workflow se relanza a sí mismo en otro runner (máximo 4 intentos) en vez de colgarse.
+      - name: Comprobar acceso al WordPress
+        id: acceso
+        env:
+          WP_URL: ${{ vars.WP_URL || 'https://fundacioneugeniomendoza-com-726353.hostingersite.com' }}
+        run: |
+          for i in 1 2 3; do
+            code=$(curl -sS -o /dev/null -w '%{http_code}' --connect-timeout 10 --max-time 30 \
+                   -A 'FEM-publicar/1.0' "$WP_URL/wp-json/wp/v2/posts?per_page=1&_fields=id" || true)
+            case "$code" in 200|401) echo "ok=true" >> "$GITHUB_OUTPUT"; exit 0;; esac
+            echo "intento $i: respuesta '$code'"; sleep 5
+          done
+          echo "ok=false" >> "$GITHUB_OUTPUT"
+
+      - name: Relanzar en otro runner
+        if: steps.acceso.outputs.ok != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          INTENTO: ${{ inputs.intento || '1' }}
+          CARPETA: ${{ inputs.carpeta }}
+        run: |
+          if [ "$INTENTO" -ge 4 ]; then
+            echo "::error::Sin acceso al WordPress tras $INTENTO intentos en runners distintos"; exit 1
+          fi
+          siguiente=$((INTENTO + 1))
+          gh workflow run publicar-wordpress.yml --ref main -f intento=$siguiente -f carpeta="$CARPETA"
+          echo "::warning::Este runner no alcanza el WordPress; relanzado como intento $siguiente (publicar-wordpress.yml)"
+          exit 1
+
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - run: pip install requests
 
       - name: Publicar en WordPress
+        timeout-minutes: 6
         env:
           WP_APP_USER: ${{ secrets.WP_APP_USER || secrets.WP_USER }}
           WP_APP_PASS: ${{ secrets.WP_APP_PASS || secrets.WP_PASS }}
