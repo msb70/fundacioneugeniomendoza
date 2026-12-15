@@ -1,0 +1,26 @@
+{
+  "titulo": "🧥 Bazar «Vestir de esperanza» por el Día Internacional del Migrante en Medellín",
+  "slug": "bazar-vestir-de-esperanza-dia-migrante-medellin-2026",
+  "estado": "publish",
+  "categorias": ["eventos", "desarrollo-social", "ayuda-a-la-infancia"],
+  "etiquetas": ["Día Internacional del Migrante", "Personería Distrital de Medellín", "Buen Comienzo", "Alcaldía de Medellín", "Migración", "Población migrante", "Nutrición infantil", "Medellín", "Colombia"],
+  "comentarios": false,
+  "extracto": "La Personería Distrital de Medellín, Buen Comienzo y la Alcaldía de Medellín invitan a la población migrante al bazar «Vestir de esperanza»: viernes 18 de diciembre de 2026, 9:00 a. m., en el Centro Intégrate Medellín.",
+  "imagen_destacada": "vestir-de-esperanza-portada.jpg",
+  "medios": {
+    "vestir-de-esperanza-portada.jpg": {
+      "titulo": "Bazar Vestir de esperanza – portada",
+      "alt": "Portada: bazar Vestir de esperanza, Día Internacional del Migrante, viernes 18 de diciembre de 2026, 9:00 a. m., Centro Intégrate Medellín"
+    },
+    "vestir-de-esperanza-afiche.jpg": {
+      "titulo": "Bazar Vestir de esperanza – afiche",
+      "alt": "Afiche del bazar Vestir de esperanza por el Día Internacional del Migrante: viernes 18 de diciembre de 2026, 9:00 a. m., Centro Intégrate Medellín, frente a Urgencias Clínica Victoriana, Carrera 49, Av. Oriental # 58-40; Personería Distrital de Medellín, Buen Comienzo y Alcaldía de Medellín"
+    }
+  },
+  "evento": {
+    "titulo": "Bazar «Vestir de esperanza» – Día Internacional del Migrante",
+    "inicio": "2026-12-18",
+    "hora": "9:00 a. m. (Colombia)",
+    "lugar": "Centro Intégrate Medellín, Carrera 49, Av. Oriental # 58-40, Medellín, Colombia"
+  }
+}
