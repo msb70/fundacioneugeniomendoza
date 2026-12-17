@@ -1,0 +1,15 @@
+{
+  "titulo": "🎓 Permanecer en la universidad también requiere oportunidades para generar ingresos",
+  "slug": "permanecer-universidad-oportunidades-ingresos-unesco-2026",
+  "estado": "publish",
+  "categorias": ["educacion", "emprendimiento", "ayuda-a-la-infancia"],
+  "etiquetas": ["Fundación Eugenio Mendoza", "UNESCO", "UNESCO IESALC", "Educación superior", "Permanencia universitaria", "emprendimiento juvenil", "ABC del Emprendedor", "Familias Fuertes", "primera infancia", "Jóvenes", "América Latina y el Caribe"],
+  "comentarios": false,
+  "extracto": "Una lectura del informe regional de UNESCO IESALC sobre educación superior en América Latina y el Caribe desde la educación, el emprendimiento juvenil y la primera infancia.",
+  "imagen_destacada": "educacion-superior-unesco-2026-portada.jpg",
+  "medios": {
+    "educacion-superior-unesco-2026-portada.jpg": {"titulo": "Permanecer en la universidad también requiere oportunidades para generar ingresos – portada", "alt": "Portada: Permanecer en la universidad también requiere oportunidades para generar ingresos. De 15 a 31 millones de estudiantes en veinte años, junto a la tapa del informe de UNESCO IESALC"},
+    "educacion-superior-unesco-2026-tapa.jpg": {"titulo": "Una mirada sobre la educación superior en América Latina y el Caribe, UNESCO IESALC 2026 – tapa", "alt": "Tapa del informe Una mirada sobre la educación superior en América Latina y el Caribe, UNESCO IESALC, 2026"},
+    "unesco-iesalc-educacion-superior-america-latina-caribe-2026.pdf": {"titulo": "UNESCO IESALC – Una mirada sobre la educación superior en América Latina y el Caribe (PDF)", "alt": ""}
+  }
+}
