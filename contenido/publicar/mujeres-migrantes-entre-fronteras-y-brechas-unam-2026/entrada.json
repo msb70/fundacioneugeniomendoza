@@ -1,0 +1,41 @@
+{
+  "titulo": "👩 Mujeres migrantes entre fronteras y brechas: economía, cuidados y decisiones migratorias",
+  "slug": "mujeres-migrantes-entre-fronteras-y-brechas-unam-2026",
+  "estado": "publish",
+  "categorias": [
+    "desarrollo-social",
+    "emprendimiento"
+  ],
+  "etiquetas": [
+    "Fundación Eugenio Mendoza",
+    "UNAM",
+    "Mujeres migrantes",
+    "Migración",
+    "economía del cuidado",
+    "Brecha salarial",
+    "Remesas",
+    "Vidas en Movimiento",
+    "Familias Fuertes",
+    "ABC del Emprendedor",
+    "Educación financiera",
+    "México",
+    "América Latina"
+  ],
+  "comentarios": false,
+  "extracto": "Lectura del libro de la UNAM «Mujeres migrantes en el mundo: entre fronteras y brechas» (2026): la idea central, cuatro hallazgos y sus aplicaciones para los programas de la Fundación.",
+  "imagen_destacada": "mujeres-migrantes-unam-2026-portada.jpg",
+  "medios": {
+    "mujeres-migrantes-unam-2026-portada.jpg": {
+      "titulo": "Mujeres migrantes entre fronteras y brechas – portada",
+      "alt": "Portada: Mujeres migrantes entre fronteras y brechas. El salario femenino equivalía al 82,5 % del masculino en América Latina en 2022, según la serie citada en el libro de la UNAM"
+    },
+    "mujeres-migrantes-unam-2026-fem-infografia.jpg": {
+      "titulo": "Mujeres migrantes entre fronteras y brechas – infografía FEM",
+      "alt": "Infografía: la desigualdad laboral y la distribución del cuidado condicionan las trayectorias migratorias; 581 mujeres y 1.657 hombres en el registro México–Estados Unidos de marzo de 2015; salario femenino del 82,5 % del masculino en 2022; remesas a México del 12,4 %, 17,7 % y 18,5 % de la masa salarial; cuatro hallazgos y aplicaciones para la Fundación"
+    },
+    "mujeres-migrantes-unam-2026-fem-infografia.pdf": {
+      "titulo": "Mujeres migrantes entre fronteras y brechas – infografía FEM (PDF)",
+      "alt": ""
+    }
+  }
+}

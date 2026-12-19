@@ -1,0 +1,47 @@
+{
+  "titulo": "🤖 Una transición con oportunidades empieza por las personas",
+  "slug": "transicion-ia-oportunidades-personas-banco-mundial-2026",
+  "estado": "publish",
+  "categorias": [
+    "desarrollo-social",
+    "emprendimiento"
+  ],
+  "etiquetas": [
+    "Fundación Eugenio Mendoza",
+    "Banco Mundial",
+    "Inteligencia artificial",
+    "Habilidades digitales",
+    "Alfabetización digital",
+    "Primera infancia",
+    "ABC del Emprendedor",
+    "Palante",
+    "Sala Mendoza",
+    "Emprendimiento",
+    "América Latina y el Caribe"
+  ],
+  "comentarios": false,
+  "extracto": "Lectura del Panorama Económico de América Latina y el Caribe del Banco Mundial (octubre de 2026) y cuatro caminos para actuar desde la Fundación Eugenio Mendoza.",
+  "imagen_destacada": "transicion-ia-banco-mundial-2026-portada.jpg",
+  "medios": {
+    "transicion-ia-banco-mundial-2026-portada.jpg": {
+      "titulo": "Una transición con oportunidades empieza por las personas – portada",
+      "alt": "Portada: Una transición con oportunidades empieza por las personas, junto a la tapa del informe del Banco Mundial Panorama económico de América Latina y el Caribe, octubre de 2026"
+    },
+    "transicion-ia-banco-mundial-2026-tapa.jpg": {
+      "titulo": "Banco Mundial – Aprovechando la transición de la IA (octubre 2026) – tapa",
+      "alt": "Tapa del informe del Banco Mundial Panorama económico de América Latina y el Caribe: Aprovechando la transición de la IA, octubre de 2026"
+    },
+    "transicion-ia-fem-infografia.jpg": {
+      "titulo": "La transición de la IA en América Latina y el Caribe – infografía FEM",
+      "alt": "Infografía: 2,2 % de crecimiento regional previsto para 2026; 17 % de mediana regional de adopción de IA generativa; 76 % de estudiantes de 13 países sin nivel mínimo en matemáticas en PISA 2025; cuatro líneas de acción para la Fundación: primera infancia, desarrollo social, emprendimiento e ingresos y cultura"
+    },
+    "transicion-ia-fem-infografia.pdf": {
+      "titulo": "La transición de la IA en América Latina y el Caribe – infografía FEM (PDF)",
+      "alt": ""
+    },
+    "banco-mundial-panorama-economico-alc-octubre-2026-transicion-ia.pdf": {
+      "titulo": "Banco Mundial – Panorama económico de América Latina y el Caribe, octubre 2026: Aprovechando la transición de la IA (PDF)",
+      "alt": ""
+    }
+  }
+}

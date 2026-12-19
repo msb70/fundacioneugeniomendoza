@@ -1,0 +1,35 @@
+{
+  "titulo": "🤝 Escuchar para conectar mejor con las comunidades",
+  "slug": "escuchar-para-conectar-mejor-con-las-comunidades",
+  "estado": "publish",
+  "categorias": [
+    "desarrollo-social"
+  ],
+  "etiquetas": [
+    "Fundación Eugenio Mendoza",
+    "Participación comunitaria",
+    "Escucha activa",
+    "Empatía",
+    "Comunicación asertiva",
+    "Desarrollo comunitario",
+    "Rendición de cuentas",
+    "Norma Humanitaria Esencial",
+    "UNICEF",
+    "ABC del Emprendedor",
+    "Primera infancia",
+    "Cultura"
+  ],
+  "comentarios": false,
+  "extracto": "La relación con las familias, los emprendedores y los actores culturales se fortalece cuando sus experiencias orientan las decisiones y reciben una respuesta concreta.",
+  "imagen_destacada": "escuchar-para-conectar-portada.jpg",
+  "medios": {
+    "escuchar-para-conectar-portada.jpg": {
+      "titulo": "Escuchar para conectar mejor con las comunidades – portada",
+      "alt": "Portada: Escuchar para conectar mejor con las comunidades. Blog de la Fundación Eugenio Mendoza, escucha y participación comunitaria"
+    },
+    "fem-articulo-escuchar-para-conectar-mejor-con-las-comunidades.pdf": {
+      "titulo": "Escuchar para conectar mejor con las comunidades – artículo FEM (PDF)",
+      "alt": ""
+    }
+  }
+}

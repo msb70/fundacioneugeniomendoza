@@ -1,0 +1,45 @@
+{
+  "titulo": "🌎 Migración y desarrollo: una agenda de inclusión para la región",
+  "slug": "migracion-desarrollo-agenda-inclusion-cepal-2026",
+  "estado": "publish",
+  "categorias": [
+    "desarrollo-social",
+    "ayuda-a-la-infancia"
+  ],
+  "etiquetas": [
+    "Fundación Eugenio Mendoza",
+    "CEPAL",
+    "Migración",
+    "Vidas en Movimiento",
+    "Niñez migrante",
+    "Remesas",
+    "Retorno",
+    "Darién",
+    "Emprendimiento",
+    "Educación financiera",
+    "Colombia",
+    "Venezuela",
+    "América Latina y el Caribe"
+  ],
+  "comentarios": false,
+  "extracto": "El Informe Especial Nº 4 de la CEPAL examina cómo cambian las rutas, los retornos y las remesas tras la reorientación de la política migratoria de Estados Unidos, y qué puede aportar la sociedad civil.",
+  "imagen_destacada": "migracion-desarrollo-cepal-2026-portada.jpg",
+  "medios": {
+    "migracion-desarrollo-cepal-2026-portada.jpg": {
+      "titulo": "Migración y desarrollo: una agenda de inclusión para la región – portada",
+      "alt": "Portada: Migración y desarrollo, una agenda de inclusión para la región. Reducción del 93,3 % en el promedio mensual de aprehensiones de la Patrulla Fronteriza de Estados Unidos, según el Informe Especial Nº 4 de la CEPAL"
+    },
+    "migracion-cepal-2026-fem-infografia.jpg": {
+      "titulo": "Migración en movimiento – infografía FEM",
+      "alt": "Infografía Migración en movimiento: −93,3 % de aprehensiones fronterizas; 24 millones de personas de América Latina y el Caribe en Estados Unidos; 69,5 % de origen venezolano en el Darién en 2024; retornos y rutas inversas; variación de las remesas en 2025 por país; 2,13 millones de PPT autorizados en Colombia; respuesta desde la Fundación"
+    },
+    "migracion-cepal-2026-fem-infografia.pdf": {
+      "titulo": "Migración en movimiento – infografía FEM (PDF)",
+      "alt": ""
+    },
+    "fem-articulo-migracion-y-desarrollo-cepal-2026.pdf": {
+      "titulo": "Migración y desarrollo: una agenda de inclusión para la región – artículo FEM (PDF)",
+      "alt": ""
+    }
+  }
+}
