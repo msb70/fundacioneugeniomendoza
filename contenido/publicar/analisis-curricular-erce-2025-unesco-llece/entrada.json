@@ -1,0 +1,40 @@
+{
+  "titulo": "📚 Qué esperan los currículos que aprendan niñas y niños: el análisis curricular del ERCE 2025",
+  "slug": "analisis-curricular-erce-2025-unesco-llece",
+  "estado": "publish",
+  "categorias": [
+    "educacion"
+  ],
+  "etiquetas": [
+    "UNESCO",
+    "LLECE",
+    "ERCE",
+    "Currículo",
+    "Evaluación de aprendizajes",
+    "Lectoescritura",
+    "Matemáticas",
+    "Ciencias",
+    "Habilidades fundacionales",
+    "Calidad educativa",
+    "Venezuela",
+    "Colombia",
+    "América Latina y el Caribe"
+  ],
+  "comentarios": false,
+  "extracto": "Resumen del informe de la UNESCO «Análisis curricular disciplinar» del ERCE 2025: qué contenidos y habilidades priorizan los currículos de 19 sistemas educativos de la región en lectura, escritura, matemáticas y ciencias de 3.º y 6.º grado.",
+  "imagen_destacada": "erce-2025-analisis-curricular-portada.jpg",
+  "medios": {
+    "erce-2025-analisis-curricular-portada.jpg": {
+      "titulo": "Análisis curricular del ERCE 2025 – portada",
+      "alt": "Portada: Qué esperan los currículos que aprendan niñas y niños. Resumen del estudio de la UNESCO y el LLECE, ERCE 2025, junto a la tapa del informe"
+    },
+    "erce-2025-analisis-curricular-tapa.jpg": {
+      "titulo": "UNESCO – Análisis curricular disciplinar, ERCE 2025 – tapa",
+      "alt": "Tapa del informe de la UNESCO Análisis curricular disciplinar: informe del Estudio Regional Comparativo y Explicativo (ERCE 2025), Laboratorio Latinoamericano de Evaluación de la Calidad de la Educación"
+    },
+    "unesco-llece-analisis-curricular-disciplinar-erce-2025.pdf": {
+      "titulo": "UNESCO/LLECE – Análisis curricular disciplinar. Informe del ERCE 2025 (PDF)",
+      "alt": ""
+    }
+  }
+}
