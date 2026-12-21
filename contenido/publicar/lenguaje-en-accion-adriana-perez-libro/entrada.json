@@ -1,0 +1,13 @@
+{
+  "titulo": "📖 «Lenguaje en acción»: el lenguaje como recurso para construir significados",
+  "slug": "lenguaje-en-accion-adriana-perez-libro",
+  "estado": "publish",
+  "categorias": ["educacion"],
+  "etiquetas": ["Libros", "Lenguaje", "Lectoescritura", "Formación docente", "Docentes", "Universidad del Norte", "Colombia", "Venezuela"],
+  "comentarios": false,
+  "extracto": "Reseña del libro de Adriana Pérez (Editorial Universidad del Norte, 2020): una introducción breve al lenguaje, sus propósitos sociales y sus funciones, con actividades prácticas para estudiantes y docentes.",
+  "imagen_destacada": "lenguaje-en-accion-portada.jpg",
+  "medios": {
+    "lenguaje-en-accion-portada.jpg": {"titulo": "Lenguaje en acción, de Adriana Pérez – portada de la reseña", "alt": "Portada de la reseña: El lenguaje como recurso para construir significados. Lenguaje en acción, de Adriana Pérez, Editorial Universidad del Norte"}
+  }
+}
