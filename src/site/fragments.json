@@ -71,5 +71,5 @@
 "4903a81aa811": "<style id=\"core-block-supports-inline-css\">\n.wp-elements-1 a:where(:not(.wp-element-button)){color:#902542;}.wp-elements-2 a:where(:not(.wp-element-button)){color:#902542;}.wp-elements-3 a:where(:not(.wp-element-button)){color:#902542;}.wp-elements-4 a:where(:not(.wp-element-button)){color:#902542;}.wp-elements-5 a:where(:not(.wp-element-button)){color:#902542;}.wp-container-core-columns-is-layout-7387b849{flex-wrap:nowrap;}.wp-elements-6 a:where(:not(.wp-element-button)){color:var(--wp--preset--color--muted);}\n/*# sourceURL=core-block-supports-inline-css */\n</style>",
 "637592354b59": "<script id=\"hostinger-reach-embed-js-extra\">\nvar hostinger_reach_embed_data = {\"src\":\"https://cdn-reach.hostinger.com/js/embed.js\"};\n//# sourceURL=hostinger-reach-embed-js-extra\n</script>",
 "66905bc0efe4": "<script id=\"hostinger-reach-embed-js\" src=\"/wp-content/plugins/hostinger-reach/frontend/dist/reach-embed-loader.js\"></script>",
-"b17294768ce8": "<script id=\"fem-post-rating-js-extra\">\nvar FEMRating = {\"ajaxUrl\":\"/api/rating.php\",\"nonce\":\"b4de7c9f91\"};\n//# sourceURL=fem-post-rating-js-extra\n</script>"
+"1f99f661c213": "<script id=\"fem-post-rating-js-extra\">\nvar FEMRating = {\"ajaxUrl\":\"/api/rating.php\",\"nonce\":\"960234a8cd\"};\n//# sourceURL=fem-post-rating-js-extra\n</script>"
 }
