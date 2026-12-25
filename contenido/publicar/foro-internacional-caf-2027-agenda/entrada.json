@@ -1,0 +1,35 @@
+{
+  "titulo": "🌎 Foro Internacional CAF 2027: consulta la agenda del encuentro en Panamá",
+  "slug": "foro-internacional-caf-2027-agenda",
+  "estado": "publish",
+  "categorias": [
+    "eventos",
+    "desarrollo-social"
+  ],
+  "etiquetas": [
+    "CAF",
+    "Foro Internacional CAF",
+    "Panamá",
+    "América Latina y el Caribe",
+    "Desarrollo económico",
+    "Integración regional",
+    "Filantropía",
+    "Innovación"
+  ],
+  "comentarios": false,
+  "extracto": "El Foro Internacional CAF América Latina y el Caribe 2027 se celebra el 27 y 28 de enero en Ciudad de Panamá. Consulta la agenda, las sesiones destacadas y cómo postularte.",
+  "imagen_destacada": "foro-caf-2027-portada.jpg",
+  "medios": {
+    "foro-caf-2027-portada.jpg": {
+      "titulo": "Foro Internacional CAF 2027 – portada",
+      "alt": "Portada: Foro Internacional CAF 2027, agenda disponible. 27 y 28 de enero de 2027, Panamá Convention Center, Ciudad de Panamá"
+    }
+  },
+  "evento": {
+    "titulo": "Foro Internacional CAF América Latina y el Caribe 2027",
+    "inicio": "2027-01-27",
+    "fin": "2027-01-28",
+    "hora": "Desde las 8:00 a. m. (Panamá)",
+    "lugar": "Panamá Convention Center, Ciudad de Panamá, Panamá"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "titulo": "💡 Financiar con propósito: rutas para crecer y resistir",
+  "slug": "financiar-con-proposito-finanzas-resiliencia-emprendimientos-2027",
+  "estado": "publish",
+  "categorias": [
+    "emprendimiento",
+    "desarrollo-social"
+  ],
+  "etiquetas": [
+    "Fundación Eugenio Mendoza",
+    "Banco Mundial",
+    "Inclusión financiera",
+    "Emprendimiento",
+    "Microempresas",
+    "Educación financiera",
+    "Resiliencia económica",
+    "Economía del cuidado",
+    "Desarrollo económico"
+  ],
+  "comentarios": false,
+  "extracto": "Lo que las organizaciones y los emprendimientos pueden hacer ante la brecha de financiamiento y los riesgos del futuro, a partir del informe Finance and Prosperity 2026 del Banco Mundial.",
+  "imagen_destacada": "financiar-con-proposito-portada.jpg",
+  "medios": {
+    "financiar-con-proposito-portada.jpg": {
+      "titulo": "Financiar con propósito: rutas para crecer y resistir – portada",
+      "alt": "Portada: Financiar con propósito, rutas para crecer y resistir. La brecha de crédito equivale al 72 % de la demanda potencial de las mipymes formales en economías emergentes y en desarrollo"
+    },
+    "banco-mundial-finance-and-prosperity-2026.pdf": {
+      "titulo": "Banco Mundial – Finance and Prosperity 2026 (PDF, inglés)",
+      "alt": ""
+    }
+  }
+}
