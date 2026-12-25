@@ -1,0 +1,28 @@
+{
+  "titulo": "🧩 Educar para la autonomía: la vigencia de María Montessori",
+  "slug": "educar-para-la-autonomia-vigencia-maria-montessori",
+  "estado": "publish",
+  "categorias": [
+    "educacion",
+    "ayuda-a-la-infancia"
+  ],
+  "etiquetas": [
+    "Fundación Eugenio Mendoza",
+    "María Montessori",
+    "Método Montessori",
+    "primera infancia",
+    "Educación inicial",
+    "Desarrollo infantil",
+    "Autonomía",
+    "Cuidadoras"
+  ],
+  "comentarios": false,
+  "extracto": "Libertad con límites, aprendizaje activo y el papel del adulto en el desarrollo infantil: qué aporta Montessori a los espacios de cuidado y cinco prácticas para llevar a la acción.",
+  "imagen_destacada": "educar-autonomia-montessori-portada.jpg",
+  "medios": {
+    "educar-autonomia-montessori-portada.jpg": {
+      "titulo": "Educar para la autonomía: la vigencia de María Montessori – portada",
+      "alt": "Portada: Educar para la autonomía, la vigencia de María Montessori. Cinco prácticas para acompañar a niñas y niños con libertad y límites"
+    }
+  }
+}
