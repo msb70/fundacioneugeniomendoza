@@ -1,0 +1,39 @@
+{
+  "titulo": "💛 Liderar con emoción y criterio: herramientas para el día a día de la microempresa",
+  "slug": "liderar-con-emocion-y-criterio-microempresa-pare",
+  "estado": "publish",
+  "categorias": [
+    "emprendimiento",
+    "desarrollo-social"
+  ],
+  "etiquetas": [
+    "Fundación Eugenio Mendoza",
+    "Emprendimiento",
+    "Liderazgo",
+    "Inteligencia emocional",
+    "Microempresa",
+    "Bienestar",
+    "ABC del Emprendedor"
+  ],
+  "comentarios": false,
+  "extracto": "Reconocer lo que sentimos ayuda a decidir con más claridad, cuidar las relaciones y sostener el trabajo emprendedor cuando hay incertidumbre. Incluye la guía PARE.",
+  "imagen_destacada": "liderar-emocion-criterio-portada.jpg",
+  "medios": {
+    "liderar-emocion-criterio-portada.jpg": {
+      "titulo": "Liderar con emoción y criterio: herramientas para el día a día de la microempresa – portada",
+      "alt": "Portada: Liderar con emoción y criterio: herramientas para el día a día de la microempresa. PARE: pausa, atiende, reencuadra, elige"
+    },
+    "guia-pare-emprendedores-infografia.jpg": {
+      "titulo": "Guía PARE para emprendedores – infografía",
+      "alt": "Guía PARE: pausa, atiende, reencuadra y elige; ejemplo del proveedor que se retrasó; ritual diario 1-1-1; liderar con otros; y ajustar la pausa al impacto de la decisión. Recordatorio educativo, no técnica clínica validada"
+    },
+    "guia-pare-emprendedores-infografia.pdf": {
+      "titulo": "Guía PARE para emprendedores – infografía (PDF)",
+      "alt": ""
+    },
+    "fem-articulo-liderazgo-emocional-microempresa.pdf": {
+      "titulo": "Liderar con emoción y criterio – artículo (PDF)",
+      "alt": ""
+    }
+  }
+}
